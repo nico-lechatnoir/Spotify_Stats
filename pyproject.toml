@@ -1,0 +1,10 @@
+[project]
+name = "Spotify_Stats"
+version = "0.1.0"
+description = "A Project to Analyze Spotify Data"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pandas>=2.3.3",
+    "pathlib>=1.0.1",
+]
